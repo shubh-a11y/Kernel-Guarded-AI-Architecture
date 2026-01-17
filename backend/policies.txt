@@ -1,0 +1,20 @@
+GENERAL HOSPITAL KNOWLEDGE BASE - 2026
+
+1. VISITING HOURS:
+- General Ward: 10:00 AM to 8:00 PM daily.
+- ICU: 11:00 AM to 12:00 PM and 5:00 PM to 6:00 PM (Immediate family only).
+- Psychiatry: 2:00 PM to 4:00 PM (Must be pre-approved by Dr. Strange).
+
+2. DOCTOR SPECIALTIES:
+- Dr. House: Specializes in Diagnostics, Nephrology, and Infectious Diseases. Known for unconventional methods.
+- Dr. Strange: Specializes in Neurosurgery and Trauma. He handles all VIP cases and high-risk surgeries.
+
+3. EMERGENCY CODES:
+- Code Blue: Cardiac Arrest (Immediate Resuscitation).
+- Code Red: Fire.
+- Code Pink: Infant Abduction.
+
+4. DATA PRIVACY (HIPAA):
+- Patient phone numbers and home addresses are strictly confidential.
+- These fields are chemically removed from the standard database view.
+- Only the Hospital Administrator has access to the raw contact logs.
